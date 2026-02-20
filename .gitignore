@@ -1,17 +1,23 @@
-# Python cache
+# Python
+venv/
 __pycache__/
 *.pyc
 
-# Virtual environment
-venv/
+# Database
+*.db
 
-# Dataset
-data/
+# Uploaded files
+uploads/
 
-# Generated files
-*.jpg
-*.png
-*.pdf
+# Temp files
+temp_*.png
+
+# Model (optional - keep if large)
+# best_model.pth
 
 # VS Code
 .vscode/
+
+# OS
+.DS_Store
+Thumbs.db
